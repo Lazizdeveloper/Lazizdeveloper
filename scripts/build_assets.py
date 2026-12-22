@@ -197,10 +197,7 @@ def build_hero() -> None:
         f'<rect x="0" y="0" width="210" height="26" rx="13" fill="{SKY}" fill-opacity="0.10" stroke="{SKY}" stroke-opacity="0.45"/>'
         f'<text x="105" y="17" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{SKY}" letter-spacing="0.8">FULL-STACK ENGINEER</text>'
         f'<text x="0" y="58" font-family="{SANS}" font-size="21" font-weight="800" fill="url(#titleGrad)">Building full-stack platforms &amp; shipping them to Kubernetes.</text>'
-        f'<g transform="translate({w - 228}, 0)">'
-        f'<rect x="0" y="0" width="180" height="26" rx="13" fill="{EMERALD}" fill-opacity="0.12" stroke="{EMERALD}" stroke-opacity="0.45"/>'
-        f'<text x="90" y="17" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{EMERALD}" letter-spacing="0.6">OPEN TO WORK</text>'
-        "</g></g>\n"
+        "</g>\n"
     )
 
     columns = [
