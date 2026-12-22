@@ -461,7 +461,8 @@ def build_labels_and_chips() -> None:
     chips = [
         ("chip-location.svg", "Samarkand, Uzbekistan", SKY),
         ("chip-work.svg", "Frontend Dev @ Aurent", EMERALD),
-        ("chip-education.svg", "School 21 DevOps · Najot Ta'lim", INDIGO),
+        ("chip-school21.svg", "DevOps — School 21", INDIGO),
+        ("chip-najot.svg", "Backend — Najot Ta'lim", INDIGO),
         ("chip-role.svg", "Full-Stack Engineer", AMBER),
     ]
     for fname, text, color in chips:

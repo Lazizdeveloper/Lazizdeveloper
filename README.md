@@ -9,8 +9,10 @@
 
 <img src="assets/chip-location.svg" height="34" alt="Samarkand, Uzbekistan" />
 <img src="assets/chip-work.svg" height="34" alt="Frontend Dev at Aurent" />
-<img src="assets/chip-education.svg" height="34" alt="School 21 DevOps and Najot Ta'lim" />
 <img src="assets/chip-role.svg" height="34" alt="Full-Stack Engineer" />
+<br/>
+<img src="assets/chip-school21.svg" height="34" alt="DevOps — School 21" />
+<img src="assets/chip-najot.svg" height="34" alt="Backend — Najot Ta'lim" />
 
 <br/><br/>
 
