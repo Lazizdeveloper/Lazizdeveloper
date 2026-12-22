@@ -35,7 +35,7 @@ I build web apps end to end: React frontend, Node.js backend, and deployment wit
 <sub>Veb-ilovalarni to'liq yarataman: React frontend, Node.js backend hamda Docker, Kubernetes va CI/CD orqali ishga tushirish.</sub>
 
 <img width="49%" src="assets/card-work.svg" alt="Work: Frontend Developer (React.js) at Aurent, present; full-stack side projects" />
-<img width="49%" src="assets/card-education.svg" alt="Education: School 21, DevOps, graduated, 2025 - 2026 (1.5 years); Najot Ta'lim, Backend Node.js, graduated, 2025 - 2026 (1 year 2 months)" />
+<img width="49%" src="assets/card-education.svg" alt="Education: School 21, DevOps, graduated, 04.2025 - 12.2026 (1 year 8 months); Najot Ta'lim, Backend Node.js, graduated, 11.2024 - 01.2026 (1 year 2 months)" />
 
 </div>
 

@@ -459,10 +459,10 @@ def build_about_cards() -> None:
              ["Next.js", "NestJS", "PostgreSQL"]),
         ]),
         ("education", "Education at School 21 and Najot Ta'lim", "EDUCATION · TA'LIM", EMERALD, [
-            ("terminal", "School 21", "DevOps · bitirgan · 2025 – 2026",
+            ("terminal", "School 21", "DevOps · bitirgan · 04.2025 – 12.2026",
              ["Containers, Kubernetes clusters, Helm charts", "and CI/CD pipelines on Linux."],
-             ["Docker", "Kubernetes", "Helm", "GitLab CI"], "1.5 yil"),
-            ("server", "Najot Ta'lim", "Backend Node.js · bitirgan · 2025 – 2026",
+             ["Docker", "Kubernetes", "Helm", "GitLab CI"], "1 yil 8 oy"),
+            ("server", "Najot Ta'lim", "Backend Node.js · bitirgan · 11.2024 – 01.2026",
              ["Server-side development: REST APIs,", "databases and microservices."],
              ["Node.js", "NestJS", "PostgreSQL"], "1 yil 2 oy"),
         ]),
