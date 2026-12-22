@@ -462,9 +462,9 @@ def build_about_cards() -> None:
             ("terminal", "School 21", "DevOps · bitirgan · 04.2025 – 12.2026",
              ["Containers, Kubernetes clusters, Helm charts", "and CI/CD pipelines on Linux."],
              ["Docker", "Kubernetes", "Helm", "GitLab CI"], "1 yil 8 oy"),
-            ("server", "Najot Ta'lim", "Backend Node.js · bitirgan · 11.2024 – 01.2026",
+            ("server", "Najot Ta'lim", "Backend Node.js · bitirgan · 11.2024 – 11.2025",
              ["Server-side development: REST APIs,", "databases and microservices."],
-             ["Node.js", "NestJS", "PostgreSQL"], "1 yil 2 oy"),
+             ["Node.js", "NestJS", "PostgreSQL"], "1 yil"),
         ]),
     ]
     w, h = 424, 372
