@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="assets/header.svg" alt="Laziz Shakarov - Frontend and Full-Stack Software Engineer" />
+<img width="100%" src="assets/header.svg" alt="Laziz Shakarov - Full-Stack Engineer" />
 
 <img width="100%" src="assets/hero.svg" alt="Laziz Shakarov - Engineering Overview" />
 
@@ -9,8 +9,8 @@
 
 <img src="assets/chip-location.svg" height="34" alt="Samarkand, Uzbekistan" />
 <img src="assets/chip-work.svg" height="34" alt="Frontend Dev at Aurent" />
-<img src="assets/chip-education.svg" height="34" alt="School 21 and Najot Ta'lim" />
-<img src="assets/chip-role.svg" height="34" alt="Frontend and Full-Stack" />
+<img src="assets/chip-education.svg" height="34" alt="School 21 DevOps and Najot Ta'lim" />
+<img src="assets/chip-role.svg" height="34" alt="Full-Stack Engineer" />
 
 <br/><br/>
 
@@ -27,20 +27,20 @@
 
 <br/>
 
-### Frontend & Full-Stack Engineer — React · Next.js · TypeScript · Vite · NestJS
+### Full-Stack Engineer — React · Node.js · NestJS · Docker · Kubernetes
 
-I build responsive, accessible web applications and scalable full-stack systems with clean component architecture, strict type safety, and maintainable code.<br/>
-<sub>Zamonaviy frontend (React, Next.js, TypeScript, Vite) hamda barqaror backend API (Node.js, NestJS, PostgreSQL, Docker) tizimlarini yarataman.</sub>
+I build web apps end to end: React frontend, Node.js backend, and deployment with Docker, Kubernetes and CI/CD.<br/>
+<sub>Veb-ilovalarni to'liq yarataman: React frontend, Node.js backend hamda Docker, Kubernetes va CI/CD orqali ishga tushirish.</sub>
 
 <br/>
 
 #### 💼 Work Experience · Ish Tajribasi
-- **Frontend Developer @ Aurent** *(present / hozirgacha)* — Building multi-vertical **Aurent POS** web SPAs (Retail, Restaurant, Pharmacy), Electron desktop cashier apps, and shared monorepo UI/API packages *(React, Vite, Tailwind CSS, Zustand, TanStack Query)*.
+- **Frontend Developer (React.js) @ Aurent** *(present / hozirgacha)* — Building multi-vertical **Aurent POS** web SPAs (Retail, Restaurant, Pharmacy), Electron desktop cashier apps, and shared monorepo UI/API packages *(React, Vite, Tailwind CSS, Zustand, TanStack Query)*.
 - **Full-Stack & Side Projects** — Marketplaces with escrow, booking platforms, high-load REST APIs &amp; GitOps automation.
 
 #### 🎓 Education · Ta'lim
-- 🏫 **School 21** *(2025 – present / 2025 – hozirgacha)* — C, Unix systems, algorithms &amp; data structures
-- 🎓 **Najot Ta'lim** *(2025 – 2026)* — Full-Stack JavaScript/TypeScript, NestJS, Microservices &amp; DevOps
+- 🏫 **School 21** *(2025 – 2026)* — DevOps, graduated / DevOps yo'nalishini bitirgan
+- 🎓 **Najot Ta'lim** *(2025 – 2026)* — Backend Node.js, graduated / Backend Node.js yo'nalishini bitirgan
 
 ⚡ Clean Code (DRY / SRP) &nbsp;·&nbsp; 🧩 Component Architecture &nbsp;·&nbsp; 🛡️ Type Safety &nbsp;·&nbsp; 🚀 Scalable Systems
 
@@ -69,7 +69,7 @@ I build responsive, accessible web applications and scalable full-stack systems 
 
 <img src="assets/label-devops.svg" height="30" alt="DevOps, Systems and Tooling" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=docker,linux,c,bash,git,github,githubactions,vercel,vscode,postman&theme=dark&perline=10" alt="Docker, Linux, C, Bash, Git, GitHub, GitHub Actions, Vercel, VS Code, Postman" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,gitlab,githubactions,nginx,prometheus,linux,bash,c,git,github,vercel,vscode,postman&theme=dark&perline=7" alt="Docker, Kubernetes, GitLab, GitHub Actions, Nginx, Prometheus, Linux, Bash, C, Git, GitHub, Vercel, VS Code, Postman" />
 
 <br/><br/>
 
@@ -134,6 +134,20 @@ I build responsive, accessible web applications and scalable full-stack systems 
 | 🌐 **Uptime Monitor** | GitOps serverless API & endpoint healthcheck / Avtomatik monitoring tizimi | `GitHub Actions` · `Node.js` · `GitOps` | [Code](https://github.com/Lazizdeveloper/uptime-monitor) |
 | ⚡ **AGY Quota Rotator** | Automated multi-account quota hot-swapper CLI / Kvota boshqaruvchi CLI | `Python` · `CLI Tooling` | [Code](https://github.com/Lazizdeveloper/antigravity-multi-account-rotator) |
 
+<br/>
+
+#### 🎓 School 21 · DevOps Track
+
+| Project / Loyiha | What I built / Nima qilindi | Stack |
+| :--- | :--- | :--- |
+| 🗳️ **Final Project** | Voting app of 4 services with unit tests and a build → test → staging → prod pipeline (manual prod gate) / Yakuniy loyiha | `Kubernetes` · `Helm` · `GitLab CI` · `Python` · `Node.js` |
+| 🔁 **CI/CD Pipeline** | GitLab Runner in Kubernetes, unit and Postman tests, Helm deploy to staging / CI/CD quvuri | `GitLab CI` · `Helm` · `Postman` |
+| 📦 **Helm & Kustomize** | One microservice app packaged both as a Helm chart and as Kustomize overlays / Paketlash | `Helm` · `Kustomize` |
+| ☸️ **Advanced Kubernetes** | 3-node k3s cluster with Ingress-Nginx, cert-manager TLS, persistent volumes and Prometheus Operator / k3s klasteri | `k3s` · `Vagrant` · `Prometheus` |
+| 🐳 **Containers & Orchestration** | Dockerfiles, Docker Compose and a 3-node Docker Swarm / Konteynerlar orkestratsiyasi | `Docker` · `Compose` · `Swarm` |
+
+<sub>Source code lives on the School 21 GitLab · Kodlar School 21 GitLab'ida saqlanadi.</sub>
+
 </div>
 
 <br/>
@@ -181,7 +195,7 @@ I build responsive, accessible web applications and scalable full-stack systems 
 
 <br/>
 
-<sub>Built in Samarkand · shipped with React, Next.js, TypeScript &amp; NestJS.</sub>
+<sub>Built in Samarkand · shipped with React, NestJS, Docker &amp; Kubernetes.</sub>
 
 <img width="100%" src="assets/footer.svg" alt="" />
 

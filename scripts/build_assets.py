@@ -128,7 +128,7 @@ def build_header() -> None:
         f'<path d="M 24 0 L 0 0 0 24" fill="none" stroke="{BORDER}" stroke-width="0.6" stroke-opacity="0.35"/>'
         "</pattern>"
     )
-    s = svg_open(w, h, "Laziz Shakarov - Frontend and Full-Stack Software Engineer", defs)
+    s = svg_open(w, h, "Laziz Shakarov - Full-Stack Engineer", defs)
     s += f'<rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="16" fill="{BG}" stroke="url(#brandGrad)" stroke-width="1.5"/>\n'
     s += f'<rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="15" fill="url(#grid)"/>\n'
     s += f'<rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="15" fill="url(#hdrGlow)"/>\n'
@@ -145,8 +145,8 @@ def build_header() -> None:
     s += (
         '<g transform="translate(122, 42)">'
         f'<text x="0" y="24" font-family="{SANS}" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Laziz Shakarov</text>'
-        f'<text x="0" y="50" font-family="{SANS}" font-size="14.5" font-weight="600" fill="{SKY}">Frontend &amp; Full-Stack Software Engineer</text>'
-        f'<text x="0" y="72" font-family="{MONO}" font-size="11.5" fill="{MUTED}">React · Next.js · TypeScript · Vite · Node.js · NestJS</text>'
+        f'<text x="0" y="50" font-family="{SANS}" font-size="14.5" font-weight="600" fill="{SKY}">Full-Stack Engineer</text>'
+        f'<text x="0" y="72" font-family="{MONO}" font-size="11.5" fill="{MUTED}">React · Next.js · NestJS · Docker · Kubernetes · CI/CD</text>'
         "</g>\n"
     )
 
@@ -162,8 +162,8 @@ def build_header() -> None:
         f'<line x1="0" y1="28" x2="{tw_box}" y2="28" stroke="{BORDER}" stroke-width="1"/>'
         f'<text x="14" y="49" font-family="{MONO}" font-size="11" fill="{INDIGO}">const <tspan fill="{TEXT}">laziz</tspan> = &#123;</text>'
         f'<text x="26" y="67" font-family="{MONO}" font-size="11" fill="{MUTED}">company: <tspan fill="{EMERALD}">"Aurent POS"</tspan>,</text>'
-        f'<text x="26" y="85" font-family="{MONO}" font-size="11" fill="{MUTED}">stack: <tspan fill="{SKY}">["React", "Next", "TS"]</tspan>,</text>'
-        f'<text x="26" y="103" font-family="{MONO}" font-size="11" fill="{MUTED}">focus: <tspan fill="{AMBER}">"Clean UI &amp; Scale"</tspan></text>'
+        f'<text x="26" y="85" font-family="{MONO}" font-size="11" fill="{MUTED}">stack: <tspan fill="{SKY}">["React", "Nest", "K8s"]</tspan>,</text>'
+        f'<text x="26" y="103" font-family="{MONO}" font-size="11" fill="{MUTED}">focus: <tspan fill="{AMBER}">"Build, Ship &amp; Run"</tspan></text>'
         f'<text x="14" y="118" font-family="{MONO}" font-size="11" fill="{INDIGO}">&#125;;</text>'
         "</g>\n"
     )
@@ -195,8 +195,8 @@ def build_hero() -> None:
     s += (
         '<g transform="translate(24, 22)">'
         f'<rect x="0" y="0" width="210" height="26" rx="13" fill="{SKY}" fill-opacity="0.10" stroke="{SKY}" stroke-opacity="0.45"/>'
-        f'<text x="105" y="17" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{SKY}" letter-spacing="0.8">FRONTEND &amp; FULL-STACK</text>'
-        f'<text x="0" y="58" font-family="{SANS}" font-size="21" font-weight="800" fill="url(#titleGrad)">Building fast, accessible UIs &amp; scalable full-stack platforms.</text>'
+        f'<text x="105" y="17" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{SKY}" letter-spacing="0.8">FULL-STACK ENGINEER</text>'
+        f'<text x="0" y="58" font-family="{SANS}" font-size="21" font-weight="800" fill="url(#titleGrad)">Building full-stack platforms &amp; shipping them to Kubernetes.</text>'
         f'<g transform="translate({w - 228}, 0)">'
         f'<rect x="0" y="0" width="180" height="26" rx="13" fill="{EMERALD}" fill-opacity="0.12" stroke="{EMERALD}" stroke-opacity="0.45"/>'
         f'<text x="90" y="17" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{EMERALD}" letter-spacing="0.6">OPEN TO WORK</text>'
@@ -218,7 +218,7 @@ def build_hero() -> None:
             299,
             INDIGO,
             "glow2",
-            "// 02 · FULL-STACK API",
+            "// 02 · BACKEND API",
             "Node.js, NestJS &amp; DBs",
             "RESTful APIs, auth/RBAC, Redis",
             "caching &amp; PostgreSQL schemas.",
@@ -228,11 +228,11 @@ def build_hero() -> None:
             574,
             EMERALD,
             "glow3",
-            "// 03 · WORK &amp; CS",
-            "Aurent &amp; School 21",
-            "Multi-vertical POS SPAs, Electron",
-            "apps, C/Unix systems &amp; GitOps.",
-            [("Aurent POS", 74), ("Electron", 66), ("C / Unix", 64)],
+            "// 03 · DEVOPS",
+            "Kubernetes, Helm &amp; CI/CD",
+            "k3s clusters, staging/prod delivery",
+            "pipelines, Ingress &amp; monitoring.",
+            [("k3s", 40), ("Helm", 46), ("GitLab CI", 74), ("Linux", 50)],
         ),
     ]
 
@@ -461,8 +461,8 @@ def build_labels_and_chips() -> None:
     chips = [
         ("chip-location.svg", "Samarkand, Uzbekistan", SKY),
         ("chip-work.svg", "Frontend Dev @ Aurent", EMERALD),
-        ("chip-education.svg", "School 21 · Najot Ta'lim", INDIGO),
-        ("chip-role.svg", "Frontend & Full-Stack", AMBER),
+        ("chip-education.svg", "School 21 DevOps · Najot Ta'lim", INDIGO),
+        ("chip-role.svg", "Full-Stack Engineer", AMBER),
     ]
     for fname, text, color in chips:
         h = 34
@@ -475,7 +475,8 @@ def build_labels_and_chips() -> None:
     # Architecture micro-pills cloud
     groups = [
         (SKY, ["Component Architecture", "Design Systems", "Responsive UI", "TanStack Query", "Zustand", "Tailwind v4"]),
-        (INDIGO, ["Monorepos", "RESTful APIs", "JWT & RBAC", "Microservices", "GitOps", "Clean Code (DRY / SRP)"]),
+        (INDIGO, ["Monorepos", "RESTful APIs", "JWT & RBAC", "Microservices", "Clean Code (DRY / SRP)"]),
+        (EMERALD, ["Kubernetes (k3s)", "Helm & Kustomize", "GitLab CI/CD", "Docker Swarm", "Ingress & TLS", "Prometheus", "GitOps"]),
     ]
     w_box, max_w, gap, ph = 860, 810, 10, 32
     items = [(tag, col) for col, tags in groups for tag in tags]
