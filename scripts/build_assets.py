@@ -438,6 +438,59 @@ def build_sections() -> None:
         write_svg(filename, s + "</svg>\n")
 
 
+# ───────────────────────────── Experience & Education ─────────────────────────────
+ABOUT_ICONS = {
+    "briefcase": '<rect x="10" y="15" width="20" height="14" rx="2.5"/><path d="M16 15v-2.5a1.5 1.5 0 0 1 1.5-1.5h5a1.5 1.5 0 0 1 1.5 1.5V15M10 21h20"/>',
+    "layers": '<path d="M20 10l10 5-10 5-10-5z"/><path d="M10 20l10 5 10-5"/><path d="M10 25l10 5 10-5"/>',
+    "terminal": '<rect x="9" y="11" width="22" height="18" rx="3"/><path d="M14 17l3.5 3-3.5 3M20 24h6"/>',
+    "server": '<rect x="10" y="10" width="20" height="8.5" rx="2"/><rect x="10" y="21.5" width="20" height="8.5" rx="2"/><path d="M14 14.2h.1M14 25.8h.1M19 14.2h7M19 25.8h7"/>',
+}
+
+
+def build_about_cards() -> None:
+    """Generate the experience and education cards of the About section."""
+    cards = [
+        ("work", "Work experience at Aurent and side projects", "WORK · ISH TAJRIBASI", SKY, [
+            ("briefcase", "Aurent", "Frontend Developer (React.js) · hozirgacha",
+             ["Aurent POS web apps for retail, restaurant and", "pharmacy, plus Electron desktop cashier apps."],
+             ["React", "Vite", "Zustand", "Electron"]),
+            ("layers", "Side Projects", "Full-Stack",
+             ["Marketplaces with escrow, booking platforms,", "REST APIs and GitOps automation."],
+             ["Next.js", "NestJS", "PostgreSQL"]),
+        ]),
+        ("education", "Education at School 21 and Najot Ta'lim", "EDUCATION · TA'LIM", EMERALD, [
+            ("terminal", "School 21", "DevOps · bitirgan · 2025 – 2026",
+             ["Containers, Kubernetes clusters, Helm charts", "and CI/CD pipelines on Linux."],
+             ["Docker", "Kubernetes", "Helm", "GitLab CI"]),
+            ("server", "Najot Ta'lim", "Backend Node.js · bitirgan · 2025 – 2026",
+             ["Server-side development: REST APIs,", "databases and microservices."],
+             ["Node.js", "NestJS", "PostgreSQL"]),
+        ]),
+    ]
+    w, h = 424, 372
+    for name, title, heading, color, entries in cards:
+        s = svg_open(w, h, title, GRAD_DEFS)
+        s += f'<rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="1.5"/>\n'
+        s += f'<text x="20" y="31" font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="0.8" fill="{color}">{esc(heading)}</text>\n'
+        for i, (icon, name_txt, role, lines, tags) in enumerate(entries):
+            y = 48 + i * 162
+            s += f'<line x1="20" y1="{y}" x2="{w - 20}" y2="{y}" stroke="{BORDER}"/>\n'
+            s += (
+                f'<g transform="translate(20, {y + 16})"><rect width="40" height="40" rx="10" fill="{color}" fill-opacity="0.12" stroke="{color}" stroke-opacity="0.5"/>'
+                f'<g fill="none" stroke="{color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ABOUT_ICONS[icon]}</g></g>\n'
+            )
+            s += f'<text x="74" y="{y + 33}" font-family="{SANS}" font-size="16" font-weight="700" fill="#ffffff">{esc(name_txt)}</text>\n'
+            s += f'<text x="74" y="{y + 52}" font-family="{SANS}" font-size="12.5" font-weight="600" fill="{color}">{esc(role)}</text>\n'
+            for j, line in enumerate(lines):
+                s += f'<text x="20" y="{y + 81 + j * 19}" font-family="{SANS}" font-size="13" fill="{SOFT}">{esc(line)}</text>\n'
+            x = 20.0
+            for tag in tags:
+                pill, pw = render_pill(x, y + 114, tag, color)
+                s += pill
+                x += pw + 8
+        write_svg(f"card-{name}.svg", s + "\n</svg>\n")
+
+
 # ───────────────────────────── Labels, Chips & Pills ─────────────────────────────
 def build_labels_and_chips() -> None:
     """Generate category labels, top status chips, and architecture pills."""
@@ -550,6 +603,7 @@ if __name__ == "__main__":
     build_hero()
     build_project_cards()
     build_sections()
+    build_about_cards()
     build_labels_and_chips()
     build_socials_and_footer()
     print("Generated all SVG assets into", OUT_DIR)

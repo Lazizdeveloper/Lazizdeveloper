@@ -34,17 +34,8 @@
 I build web apps end to end: React frontend, Node.js backend, and deployment with Docker, Kubernetes and CI/CD.<br/>
 <sub>Veb-ilovalarni to'liq yarataman: React frontend, Node.js backend hamda Docker, Kubernetes va CI/CD orqali ishga tushirish.</sub>
 
-<br/>
-
-#### 💼 Work Experience · Ish Tajribasi
-- **Frontend Developer (React.js) @ Aurent** *(present / hozirgacha)* — Building multi-vertical **Aurent POS** web SPAs (Retail, Restaurant, Pharmacy), Electron desktop cashier apps, and shared monorepo UI/API packages *(React, Vite, Tailwind CSS, Zustand, TanStack Query)*.
-- **Full-Stack & Side Projects** — Marketplaces with escrow, booking platforms, high-load REST APIs &amp; GitOps automation.
-
-#### 🎓 Education · Ta'lim
-- 🏫 **School 21** *(2025 – 2026)* — DevOps, graduated / DevOps yo'nalishini bitirgan
-- 🎓 **Najot Ta'lim** *(2025 – 2026)* — Backend Node.js, graduated / Backend Node.js yo'nalishini bitirgan
-
-⚡ Clean Code (DRY / SRP) &nbsp;·&nbsp; 🧩 Component Architecture &nbsp;·&nbsp; 🛡️ Type Safety &nbsp;·&nbsp; 🚀 Scalable Systems
+<img width="49%" src="assets/card-work.svg" alt="Work: Frontend Developer (React.js) at Aurent, present; full-stack side projects" />
+<img width="49%" src="assets/card-education.svg" alt="Education: School 21, DevOps, graduated, 2025 - 2026; Najot Ta'lim, Backend Node.js, graduated, 2025 - 2026" />
 
 </div>
 
