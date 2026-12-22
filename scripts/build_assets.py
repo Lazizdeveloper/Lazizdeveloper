@@ -461,10 +461,10 @@ def build_about_cards() -> None:
         ("education", "Education at School 21 and Najot Ta'lim", "EDUCATION · TA'LIM", EMERALD, [
             ("terminal", "School 21", "DevOps · bitirgan · 2025 – 2026",
              ["Containers, Kubernetes clusters, Helm charts", "and CI/CD pipelines on Linux."],
-             ["Docker", "Kubernetes", "Helm", "GitLab CI"]),
+             ["Docker", "Kubernetes", "Helm", "GitLab CI"], "1.5 yil"),
             ("server", "Najot Ta'lim", "Backend Node.js · bitirgan · 2025 – 2026",
              ["Server-side development: REST APIs,", "databases and microservices."],
-             ["Node.js", "NestJS", "PostgreSQL"]),
+             ["Node.js", "NestJS", "PostgreSQL"], "1 yil 2 oy"),
         ]),
     ]
     w, h = 424, 372
@@ -472,7 +472,7 @@ def build_about_cards() -> None:
         s = svg_open(w, h, title, GRAD_DEFS)
         s += f'<rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="1.5"/>\n'
         s += f'<text x="20" y="31" font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="0.8" fill="{color}">{esc(heading)}</text>\n'
-        for i, (icon, name_txt, role, lines, tags) in enumerate(entries):
+        for i, (icon, name_txt, role, lines, tags, *duration) in enumerate(entries):
             y = 48 + i * 162
             s += f'<line x1="20" y1="{y}" x2="{w - 20}" y2="{y}" stroke="{BORDER}"/>\n'
             s += (
@@ -481,6 +481,8 @@ def build_about_cards() -> None:
             )
             s += f'<text x="74" y="{y + 33}" font-family="{SANS}" font-size="16" font-weight="700" fill="#ffffff">{esc(name_txt)}</text>\n'
             s += f'<text x="74" y="{y + 52}" font-family="{SANS}" font-size="12.5" font-weight="600" fill="{color}">{esc(role)}</text>\n'
+            if duration:
+                s += f'<text x="{w - 20}" y="{y + 33}" text-anchor="end" font-family="{MONO}" font-size="12" font-weight="600" fill="{TEXT}">{esc(duration[0])}</text>\n'
             for j, line in enumerate(lines):
                 s += f'<text x="20" y="{y + 81 + j * 19}" font-family="{SANS}" font-size="13" fill="{SOFT}">{esc(line)}</text>\n'
             x = 20.0
